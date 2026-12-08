@@ -36,7 +36,11 @@ The Insights sheet turns the table into charts, so you can see at a glance where
 
 ## 3. Bugs
 
-Every failed check became a bug, WEB-6 to WEB-29, 24 in total: 2 high, 11 medium, 11 low. A few of them:
+Every failed check became a bug, WEB-6 to WEB-29, 24 in total: 2 high, 11 medium, 11 low. We logged them in Jira, in a project called WebsiteQATest. Each ticket has a short title, a description of what we saw, a priority, and for 21 of the 24 a screenshot of the problem attached.
+
+<p align="center"><img src="screenshots/jira/backlog.png" alt="Jira backlog with all 24 bugs" width="70%"></p>
+
+A few of them:
 
 - **WEB-19 (High):** when the browser window gets narrower the layout breaks and some menu items just disappear. The "Project 2024" page becomes unreachable, and there is no other way to get to it.
 - **WEB-25 (High):** the site has no accessibility menu or toolbar at all.
@@ -48,6 +52,48 @@ Every failed check became a bug, WEB-6 to WEB-29, 24 in total: 2 high, 11 medium
 - **WEB-28:** the ROZENBLATT logo in the footer opens an external site in the same tab, so the visitor leaves the association's site.
 
 20 of the 24 bugs are usability problems. Most of the site works, but it's annoying to use in a lot of small ways.
+
+### Some tickets and the screenshots attached to them
+
+**WEB-19, High.** The one bug that blocks a whole page. No screenshot here, since you have to resize the window to see it, so the steps are in the description.
+
+<p align="center"><img src="screenshots/jira/WEB-19-ticket.png" alt="WEB-19 in Jira" width="60%"></p>
+
+**WEB-13, Medium.** The footer link the arrow points to ("Men's national team") opens an empty page.
+
+<p align="center"><img src="screenshots/jira/WEB-13-ticket.png" alt="WEB-13 in Jira" width="60%"></p>
+<p align="center"><img src="screenshots/jira/WEB-13-evidence.png" alt="WEB-13 footer link" width="80%"></p>
+
+**WEB-21, Medium.** The game links on the national team page (World Championship qualifiers) lead to a 404.
+
+<p align="center">
+  <img src="screenshots/jira/WEB-21-evidence-link.png" alt="WEB-21 the link" width="49%">
+  <img src="screenshots/jira/WEB-21-evidence-404.png" alt="WEB-21 the 404 page" width="49%">
+</p>
+
+**WEB-12, Medium.** On the News page the box around the article is too small, so part of the text only shows up after you change the window size.
+
+<p align="center"><img src="screenshots/jira/WEB-12-ticket.png" alt="WEB-12 in Jira" width="60%"></p>
+<p align="center"><img src="screenshots/jira/WEB-12-evidence.png" alt="WEB-12 news page" width="65%"></p>
+
+**WEB-27, Low.** The officials' login box sits in the top right corner of an empty page.
+
+<p align="center"><img src="screenshots/jira/WEB-27-ticket.png" alt="WEB-27 in Jira" width="60%"></p>
+<p align="center"><img src="screenshots/jira/WEB-27-evidence.png" alt="WEB-27 login page" width="80%"></p>
+
+**WEB-26, Low** and **WEB-16, Medium.** A printed fixtures table with the raw link URLs printed inside the cells, and a table of fitness test results that was put on the site as an image, so it's blurry and a screen reader can't read it.
+
+<p align="center">
+  <img src="screenshots/jira/WEB-26-evidence.png" alt="WEB-26 printed table" width="45%">
+  <img src="screenshots/jira/WEB-16-evidence.png" alt="WEB-16 text inside an image" width="53%">
+</p>
+
+**WEB-8, Low.** Hapoel Ashdod has a real logo (left, from a Google search), but on the clubs page the site shows the association's generic logo for it and for several other clubs.
+
+<p align="center">
+  <img src="screenshots/jira/WEB-8-evidence-real-logo.png" alt="WEB-8 the club's real logo" width="30%">
+  <img src="screenshots/jira/WEB-8-evidence-site.png" alt="WEB-8 the clubs page" width="45%">
+</p>
 
 ## 4. Summary report (STR)
 
@@ -84,8 +130,9 @@ deliverables/
   QA Checklist.xlsm                    66 checks with results, bugs and charts
   Test Summary Report (STR).pptx       final presentation (Hebrew)
 screenshots/                           images used in this page
+screenshots/jira/                      the Jira backlog, tickets and their attached screenshots
 ```
 
 ## Tools
 
-Excel for the checklist and charts, Chrome DevTools for screen sizes and the console, Word and PowerPoint for the plan and the report.
+Jira for the bugs, Excel for the checklist and charts, Chrome DevTools for screen sizes and the console, Word and PowerPoint for the plan and the report.
